@@ -1,0 +1,19 @@
+Copyright (c) 2026 Shikhar Rajurkar
+All rights reserved.
+
+Permission is hereby granted to any person to use and share this software
+in its original, unmodified form for personal, educational, and non-commercial
+purposes free of charge, provided that this copyright notice is retained.
+
+You may NOT, without prior written permission from the copyright holder:
+1. Modify, adapt, or create derivative works based on this software.
+2. Use this software, in whole or in part, for any commercial purpose.
+
+For commercial licensing or permission to modify this software, please contact:
+https://github.com/Deadpool477
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THIS SOFTWARE.
