@@ -72,5 +72,4 @@ The page loads fonts from Google Fonts. Offline, it falls back to your system's 
 Found a word that comes out wrong? Open an issue with the Bangla word, what the page gave, and what it should be. The rules live in the `cluster()` and `word()` functions near the bottom of `index.html`.
 
 ## License
-
-Add a license of your choice (MIT is a common default).
+Free for personal and non-commercial use. Modifications and commercial use require prior written permission. See the [LICENSE](./LICENSE) file for full terms.
